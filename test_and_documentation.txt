@@ -1,0 +1,26 @@
+The file can be test using the following cases:
+-------------------------------------------------
+Test: 1 [Balance]
+--> Enter your number: 670002814
+--> Enter marchan code: GTS45
+
+-------------------------------------------------
+Test: 2 [Deposit]
+--> Enter account number: 672192983
+--> Enter marchan code: GTS75
+   |
+--------------------------------------------------
+Test: 3 [withdraw]
+--> Enter account number: 670002814
+--> Enter marchan code: GTS45
+--> Enter amount: any amount.
+
+---------------------------------------------------
+Test: 4 [Transfer]
+--> Enter your account number: 670002814
+--> Enter beneficiary account number: 672192983
+--> Enter marchan code: GTS45 | 
+wrong case -->GSF353 
+
+Test: 5[Transfer]
+was out of time couldn't fixed the code.
